@@ -10,14 +10,12 @@ A one-page portfolio and résumé site. It's plain HTML, CSS and JavaScript, so 
 | `styles.css` | Colors, fonts and layout. The colors are at the top under `:root`. |
 | `main.js` | Highlights the current section in the menu and runs the print button. |
 | `favicon.svg` | The browser tab icon. Change `YN` to your initials. |
-| `resume.pdf` | Not included yet. Add your own PDF with this name. |
 
 ## Fill in your details
 
 1. Open `index.html` and replace every placeholder: `Your Name`, `you@example.com`, `your-handle`, the job entries, projects, skills and education.
 2. Update the `<title>`, `description` and the structured data block in `<head>`. Search engines and LinkedIn link previews read these.
 3. Change the `YN` initials in `index.html` and `favicon.svg`.
-4. Put your résumé in this folder as `resume.pdf` (visitors download it as K-Mugundan-Resume.pdf).
 
 To preview, open `index.html` in a browser.
 
