@@ -190,7 +190,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; }
 .timeline { list-style: none; margin: 0; padding: 0; }
 .entry {
   display: grid;
-  grid-template-columns: 8.5rem minmax(0, 1fr);
+  grid-template-columns: 10rem minmax(0, 1fr);
   gap: 0.25rem 1.5rem;
   padding: 0 0 2rem;
 }
@@ -221,7 +221,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; }
 
 /* Skills */
 .skills { margin: 0; display: grid; gap: 0.9rem; max-width: var(--measure); }
-.skills div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.5rem; }
+.skills div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.5rem; }
 .skills dt { font-weight: 600; font-size: var(--step--1); padding-top: 0.15rem; }
 .skills dd { margin: 0; }
 
@@ -303,5 +303,5 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.15; margin: 0; }
   .section > h2 { color: #000; }
   .entry, .project { break-inside: avoid; padding-bottom: 8pt; }
   .entry + .entry, .project + .project { padding-top: 8pt; }
-  .entry { grid-template-columns: 7rem 1fr; }
+  .entry { grid-template-columns: 8rem 1fr; }
 }
