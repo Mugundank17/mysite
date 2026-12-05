@@ -34,3 +34,4 @@ Once it's live, set that address in `og:url` in `index.html`. You can also conne
 - Write experience bullets as results with numbers ("reduced build time by 40%"), not lists of duties.
 - Keep the availability line near the top accurate. Delete it if you aren't looking.
 - The "Print this page as a résumé" link at the bottom gives a clean one-column printout.
+- 
